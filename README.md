@@ -1,5 +1,7 @@
 # WTP Faculty Selector
 
+**[Try the live demo](https://siddhubn.github.io/WTP-Faculty-Selector/)** · Uses fictional sample entries only.
+
 A browser app for drawing a faculty name at random during an event or classroom activity. Click **Start** to load the workbook, play a short spinner, and reveal one selection.
 
 ## Run locally
